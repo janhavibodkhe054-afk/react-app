@@ -1,0 +1,120 @@
+.tact-main{
+    background-image: url('https://img.freepik.com/photos-premium/hamburger-theme-halloween-fait-citrouille-sculptee-ideal-pour-celebrations-festives-creativite-culinaire_854723-63957.jpg?semt=ais_hybrid&w=740');
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: 700px;
+    position: relative;
+    width: 100%;
+    background-position: center ;
+}
+.contact-one{
+    position: absolute;
+    text-align: center;
+    margin-top: 220px;
+    
+}
+.h-one{
+    font-size: 80px;
+    color: white;
+    margin-top: -80px;
+    margin-left: -440px;
+}
+.contact-two{
+    display: flex;
+    gap: 50px;
+    padding: 100px;
+    margin-left: 240px;
+}
+.contact{
+    background-color: white;
+}
+.contact-img-two{
+    height: 100px;
+    width: 100px;
+}
+.contact-three{
+    width: 350px;
+    text-align: center;
+    box-shadow: 10px 10px 22px 22px  rgb(216, 207, 207);
+    padding: 30px;
+    height: 240px;
+    border: 1px solid white;
+}
+.contact-three:hover{
+    transition: 0.5s all ease-in;
+    transform: scale(1.1);
+}
+.spice{
+    width: 200px;
+    margin-left: 80px;
+   margin-top: -20px;
+}
+.contact-five{
+    font-size: 27px;
+    font-weight: bold;
+    
+}
+.hundred{
+    margin-top: -10px;
+}
+.contact-six{
+    margin-top: -20px;
+}
+.gallery{
+    background-color: rgb(194, 249, 249);
+    width: 100%;
+    height: 500px;
+}
+.format{
+    color: white;
+    position: absolute;
+    margin-top: -420px;
+    margin-left: 50px;
+}
+.format-one{
+    width: 300px;
+    height: 50px;
+    background-color: white;
+    color: black;
+    font-size: 19px;
+    margin-right: 20px;
+    padding-left: 10px;
+    border-radius: 8px;
+}
+.format-two{
+    width: 500px;
+    padding-bottom: 90px;
+    background-color: white;
+    color: black;
+    font-size: 19px;
+    margin-top: 20px;
+    margin-right: 800px;
+    padding-left: 10px;
+    border-radius: 8px;
+    padding-top: 10px;
+}
+.format-on{
+    width: 300px;
+    height: 50px;
+    background-color: white;
+    color: black;
+    font-size: 19px;
+    margin-right: 400px;
+    padding-left: 10px;
+    border-radius: 8px;
+}
+.send-btn{
+    width: 200px;
+    height: 50px;
+    background: linear-gradient(to right,#f5610b,#f31404);
+    color: white;
+    font-size: 19px;
+    margin-top: 20px;
+    border-radius: 40px;
+    padding-left: 10px;
+    border: 0;
+    cursor: pointer;
+}
+.send-btn:hover{
+    border:2px solid rgb(128, 212, 245);
+}

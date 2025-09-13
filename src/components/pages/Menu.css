@@ -1,0 +1,82 @@
+.card {
+  height: 400px;
+  width: 300px;
+  background-color: white;
+  color: black;
+  margin: 20px;
+  border-radius: 20px;
+  padding: 20px;
+  padding-top: -30px;
+}
+.img-one {
+  height: 200px;
+  width: 340px;
+  margin-top: -100px;
+  margin-left: -20px;
+  border-radius: 20px 20px 0 0;
+}
+.card-one {
+  border: 2px solid black;
+}
+.p-one {
+  font-size: 23px;
+  font-weight: bold;
+  margin-left: 10px;
+}
+.p-two {
+  font-size: 18px;
+  margin-left: 10px;
+}
+.p-four {
+  font-weight: bold;
+  font-size: 21px;
+  margin-top: -10px;
+  margin-left: 10px;
+}
+.p-five {
+  margin-left: 150px;
+  margin-top: -10px;
+  height: 30px;
+  width: 100px;
+  color: rgb(235, 117, 8);
+  border: 1px solid rgb(235, 117, 8);
+  background-color: transparent;
+}
+.p-five:hover{
+  background-color: orange;
+  color: white;
+  border: 1px solid orange;
+}
+.p-three {
+  margin-top: -10px;
+  margin-left: 10px;
+}
+.row-one {
+  display: flex;
+  padding-top: 30px;
+}
+.row-two {
+  display: flex;
+  padding-bottom: 20px;
+  margin-top: 30px;
+}
+.shop-main {
+  background-image: url('https://wallpaper-mania.com/wp-content/uploads/2018/09/High_resolution_wallpaper_background_ID_77700321104.jpg');
+background-repeat: no-repeat;
+background-position: center;
+background-size: cover;
+}
+.p-ffive {
+  margin-left: 140px;
+  margin-top: -30px;
+  height: 30px;
+  width: 100px;
+  color: rgb(235, 117, 8);
+  border: 1px solid rgb(235, 117, 8);
+  background-color: transparent;
+}
+.p-ffive:hover{
+  background-color: orange;
+  color: white;
+  border: 1px solid orange;
+}

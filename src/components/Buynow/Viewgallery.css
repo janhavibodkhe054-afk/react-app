@@ -1,0 +1,18 @@
+h2{
+    color: orange;
+    font-size: 50px;
+    margin-left: 570px;
+}
+.gallery-one{
+    display: flex;
+    gap: 20px;
+    margin-bottom: 20px;
+    margin-left: 200px;
+}
+.gallery-two{
+    height: 500px;
+    width: 350px;
+}
+.gallery-main{
+height: 1700px;
+}

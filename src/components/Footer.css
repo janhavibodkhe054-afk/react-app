@@ -1,0 +1,64 @@
+.foot{
+    display: flex;
+    margin-top: 20px;
+    
+    
+}
+.us{
+    color: white;
+    font-size: 20px;
+    
+    margin-left: 240px;
+    
+}
+.icon{
+    display: flex;
+    gap: 50px;
+    margin-top:50px;
+}
+.cont{
+    color: white;
+    font-size: 20px;
+    width: 270px;
+    margin-left: 250px;
+    
+}
+.work{
+    display: flex;
+    justify-content: space-between;
+}
+.act{
+    font-size: 25px;
+    padding-bottom: 20px;
+}
+.ctwo{
+    color: #f7c12c;
+}
+.king{
+    margin-top: 30px;
+    margin-bottom: -15px;
+}
+.ress{
+    margin-top: 10px;
+    margin-bottom: -15px;
+}
+hr{
+    margin-top: -15px;
+}
+.scon{
+    margin-top: 40px;
+    margin-bottom: -15px;
+}
+.bicon{
+    height: 100px;
+    width: 100px;
+}
+.spect{
+    margin-left: 200px;
+}
+.best{
+    color: white;
+    font-size: 20px;
+    width: 200px;
+    font-family:cursive;
+}

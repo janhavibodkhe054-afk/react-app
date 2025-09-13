@@ -1,0 +1,206 @@
+.about-no {
+  background-image: url("https://static.vecteezy.com/system/resources/thumbnails/053/727/213/small_2x/a-hamburger-with-cheese-and-fries-on-a-wooden-board-against-a-dark-background-with-space-for-text-photo.jpeg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1550px;
+  height: 400px;
+  margin-left: 0px;
+  margin-right: 0px;
+  position: relative;
+  color: white;
+}
+
+.about-ig-text {
+  position: absolute;
+  width: 400px;
+  margin-left: 100px;
+  margin-top: 30px;
+  height: 400px;
+}
+
+.about-main {
+  background-color: white;
+  width: 100%;
+  position: relative;
+  height: 1900px;
+}
+
+.to-one {
+  margin-top: 50px;
+  font-size: 30px;
+  color: rgb(230, 131, 11);
+  font-weight: bold;
+}
+
+.to-two {
+  margin-left: 20px;
+  font-size: 30px;
+  margin-top: -61px;
+}
+
+.to-four {
+  font-size: 20px;
+  margin-top: -20px;
+}
+
+.about-two-one {
+  padding-top: 70px;
+  display: flex;
+  margin-left: 130px;
+  margin-right: 50px;
+  height: 500px;
+}
+
+.a-img-o {
+  height: 500px;
+  width: 300px;
+  margin: 0;
+}
+
+.a-img-tw {
+  height: 300px;
+  width: 200px;
+  margin-top: -30px;
+}
+
+.a-img-th {
+  height: 250px;
+  width: 200px;
+  margin-top: 20px;
+}
+
+.img-main {
+  display: flex;
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.img-two-main {
+  height: 200px;
+  width: 300px;
+}
+
+.about-h {
+  color: black;
+  width: 700px;
+  font-size: 80px;
+  margin-top: 20px;
+}
+
+.img-logo-o {
+  height: 200px;
+  width: 200px;
+  margin-left: -50px;
+}
+
+.img-logo-t {
+  height: 150px;
+  width: 150px;
+  margin-top: -110px;
+  margin-left: 340px;
+}
+
+.img-one {
+  display: flex;
+
+  margin-top: -10px;
+}
+
+.one-p {
+  margin-left: 110px;
+  margin-top: -130px;
+  font-size: 18px;
+  font-weight: bold;
+  width: 140px;
+}
+
+.two-p {
+  margin-left: 490px;
+  margin-top: -103px;
+  font-size: 18px;
+  font-weight: bold;
+  width: 140px;
+}
+
+.go-btn {
+  background-color: rgb(247, 196, 13);
+  border: 1px solid rgb(247, 196, 13);
+  width: 160px;
+  height: 40px;
+  margin-top: 40px;
+  font-size: 17px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+.go-btn:hover{
+  background-color: rgb(244, 114, 8);
+  border: 1px solid rgb(244, 114, 8);
+}
+
+.shift {
+  background-image: url("https://img.freepik.com/premium-photo/black-stone-food-background-spices-herbs-vegetables-black-background-top-view-free-space-your-text_187166-32926.jpg");
+  margin-top: 250px;
+  height: 600px;
+  position: relative;
+  background-repeat: no-repeat;
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  margin-bottom: -100px;
+}
+.shift-one{
+    position: absolute;
+    color: white;
+    margin-top: -10px;
+    margin-left: 90px;
+}
+.shift-two{
+    display: flex;
+    gap: 40px;
+    width: 500px;
+}
+.shift-our{
+    font-size: 60px;
+    font-weight: bold;
+}
+.zone{
+    font-size: 25px;
+    font-weight: bold;
+}
+.ztwo{
+    font-size: 15px;
+    width: 300px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+}
+.shift-four{
+   color: black;
+   margin-left: 900px;
+   height: 600px;
+   background-color: orange;
+   width: 400px;
+   padding: 30px;
+   position: absolute;
+   margin-top: -60px;
+   padding-top: 100px;
+}
+.line{
+    font-weight: bold;
+    font-size: 20px;
+    margin-left: 40px;
+}
+.shift-six{
+    font-weight: bold;
+    font-size: 20px;
+    margin-top: -40px;
+    margin-left: 60px;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 10px;
+}
+.shifto{
+    margin-top:10px;
+    margin-left: 40px;
+    margin-bottom: 40px;
+    width: 300px;
+}

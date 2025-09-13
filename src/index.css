@@ -1,0 +1,518 @@
+body{
+    background-color: black;
+    width: 100%;
+    margin: 0px;
+    height: 100%;
+    overflow-x: hidden;
+}
+
+.navbar{
+    margin-top: 0px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 20px;
+   height: 80px;
+    z-index: 1000;
+    position: relative;
+}
+.brand {
+  color: #f7c12c;
+  font-size: 1.8rem;
+  font-weight: bold;
+  margin-right: 20px;
+}
+.food {
+  color: white;
+  font-size: 1.9rem;
+  font-weight: bold;
+  margin-right: 20px;
+  margin-left: 10px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  margin-left: -10px;
+}
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ab {
+  color: white;
+  font-size: 18px;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.ab:hover {
+  color: #f7c12c;
+  
+}
+.a{
+  text-decoration: none;
+}
+.login-btn {
+  background-color: transparent;
+  border: 1px solid rgb(191, 181, 37);
+  color: white;
+  border-radius: 20px;
+  width: 90px;
+  height: 35px;
+  font-size: 16px;
+}
+.login-btn:hover{
+  background-color: rgb(244, 114, 8);
+  border: 1px solid rgb(244, 114, 8);
+  border-radius: 40px;
+  color: black;
+}
+.register-btn {
+  background-color: white;
+  color: black;
+  border-radius: 20px;
+  width: 100px;
+  height: 35px;
+  font-size: 16px;
+}
+h1{
+  
+  color: white;
+  font-size: 120px;
+  margin-top: -30px;
+  width: 1500px;
+  margin-bottom: 0px;
+  padding-bottom: 40px;
+}
+.favor{
+  color: #f7c12c;
+}
+.yellow{
+  color: white;
+  margin-top: -60px;
+  width: 250px;
+}
+.one{
+  width: 170px;
+  height: 60px;
+  background-color: #f7c12c;
+  color: black;
+  border: 1px solid #f7c12c;
+  font-size: 20px;
+}
+.one:hover{
+  background-color: rgb(244, 114, 8);
+  border: 1px solid rgb(244, 114, 8);
+}
+.three{
+  display: flex;
+  gap: 10px;
+}
+.pan{
+  margin-left: 70px;
+ margin-top: -10px;
+}
+.noodle{
+ margin-left: -840px;
+  margin-top: 40px;
+  height: 600px;
+  width: 780px;
+}
+.arrow{
+  height: 100px;
+  width: 400px;
+  margin-top: 40px;
+  margin-left: -90px;
+}
+.times{
+  color: #f7c12c;
+  margin-top: 100px;
+  font-size: 30px;
+}
+.buy{
+  display: flex;
+  
+}
+.boy{
+ margin-left: 30px;
+ margin-top: -300px;
+ height: 270px;
+ width: 500px;
+ 
+}
+.two{
+  background-color: white;
+  width:100%;
+  position: relative;
+  height: 100%;
+  margin-top: -10px;
+}
+.four{
+  background-image: url('https://t4.ftcdn.net/jpg/01/41/16/55/360_F_141165557_octtJ7jKn0onrIDrXntaweAyCZk6M3z1.jpg');
+  background-position: center 80px;
+  background-repeat: no-repeat;
+  background-size: cover;
+  width: 1200px;
+  height: 650px;
+  margin-left: 160px;
+  position: relative;
+  color: white;
+}
+.jone{
+    position: absolute;
+    top: 180px;
+    left: 60px;
+    font-size: 24px;
+    font-weight: bold;
+    background-color: rgb(230, 131, 11);
+    padding: 8px 12px;
+    border-radius: 50px;
+   
+}
+.jtwo{
+   position: absolute;
+    top: 250px;
+    left: 60px;
+    font-size: 100px;
+    color: white;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    
+}
+.jthree{
+    position: absolute;
+    top: 330px;
+    left: 60px;
+    width: 450px;
+    color: white;
+    font-family:'Times New Roman', Times, serif
+}
+.jfour{
+    position: absolute;
+    top: 420px;
+    left: 60px;
+    font-size: 22px;
+    width: 240px;
+    background-color:#f7c12c;
+    padding: 8px 12px;
+    color: black;
+    height: 80px;
+    border: 1px solid #f7c12c;
+    border-radius: 5px;
+}
+.jfour:hover{
+  background-color: rgb(244, 114, 8);
+  border: 1px solid rgb(244, 114, 8);
+}
+.kone{
+    display: flex;
+    margin-top: 150px;
+    margin-left: 100px;
+}
+.ktwo{
+  background-color: white;
+  width: 400px;
+  padding: 20px;
+}
+.kthree{
+    color: black;
+    font-family:'Times New Roman', Times, serif;
+    margin-left: -10px;
+    font-size: 90px;
+}
+.kfour{
+    margin-top: -40px;
+    font-size: 45px;
+    color: black;
+    margin-left: -5px;
+}
+.kfive{
+    font-size: 17px;
+    margin-top: -20px;
+}
+.ksix{
+    font-weight: bold;
+    font-size: 40px;
+    
+}
+.kten{
+    background-color: #f7c12c;
+    color: black;
+    width: 150px;
+    height: 50px;
+    margin-left: 10px;
+    border: 1px solid #f7c12c;
+    font-size: 20px;
+    margin-top: -30px;
+}
+.kten:hover{
+  background-color: rgb(244, 114, 8);
+  border: 1px solid rgb(244, 114, 8);
+}
+.kk{
+    margin-top: -100px;
+    margin-left: 70px;
+    transition: none;
+   
+}
+.mone{
+    display: flex;
+    margin-top: 170px;
+    
+}
+.mtwo{
+  background-color: white;
+  width: 400px;
+  margin-left: 580px;
+}
+.mthree{
+    color: black;
+    margin-left: -10px;
+    font-size: 80px;
+}
+.mfour{
+    margin-top: -40px;
+    font-size: 45px;
+    color: black;
+    margin-left: -5px;
+}
+.mfive{
+    font-size: 17px;
+    margin-top: -20px;
+}
+.msix{
+    font-weight: bold;
+    font-size: 40px;
+    
+}
+
+.mm{
+ height: 500px;
+ margin-top: -150px;
+
+}
+.pone{
+    display: flex;
+    margin-top: 150px;
+    margin-left: 70px;
+}
+.ptwo{
+  background-color: white;
+  width: 400px;
+  padding: 20px;
+}
+.pthree{
+    color: black;
+    font-family:'Times New Roman', Times, serif;
+    margin-left: -10px;
+    font-size: 90px;
+}
+.pfour{
+    margin-top: -40px;
+    font-size: 45px;
+    color: black;
+    margin-left: -5px;
+}
+.pfive{
+    font-size: 17px;
+    margin-top: -20px;
+}
+.psix{
+    font-weight: bold;
+    font-size: 40px;
+    margin-right: 10px;
+}
+.pp{
+    margin-top: -150px;
+    margin-left: 70px;animation: float 2s ease-in-out infinite alternate;
+}
+.rone{
+    color: rgb(56, 55, 55);
+    font-size: 60px;
+    text-align: center;
+    margin-top: 20px;
+}
+.rtwo{
+    display: flex;
+    justify-content: space-between;
+    margin-left: 30px;
+   margin-right: 30px;
+}
+.imgo{
+    height: 280px;
+    width: 250px;
+}
+.imgt{
+    height: 330px;
+    width: 400px;
+}
+.imgn{
+    height: 280px;
+    width: 270px;
+}
+.xi{
+    font-size: 30px;
+    color: rgb(75, 74, 74);
+    font-weight: bold;
+    margin-top: -8px;
+}
+.xii{
+   font-size: 30px;
+    color: rgb(75, 74, 74);
+    font-weight: bold;
+    margin-top: -60px;
+    width: 200px; 
+    margin-left: 130px;
+}
+.xiii{
+    font-size: 30px;
+    color: rgb(75, 74, 74);
+    font-weight: bold;
+    margin-top: -20px;
+    width: 200px; 
+    margin-left: 100px;
+}
+.sone{
+    color: rgb(56, 55, 55);
+    font-size: 60px;
+    text-align: center;
+    margin-top: 90px;
+    font-weight: bold;
+}
+.smain{
+  display: flex;
+  margin-left: 410px;
+  gap:150px
+}
+.stwo{
+  height: 180px;
+  width: 180px;
+  margin-top: -40px;
+}
+.sthree{
+  height: 100px;
+  width: 100px;
+  margin-left: -45px;
+}
+.sfour{
+  height: 100px;
+  width: 100px;
+  margin-left: -10px;
+}
+.date{
+  margin-top: -5px;
+  color: black;
+  font-size: 20px;
+  margin-left: 30px;
+}
+.tim{
+  margin-top: -5px;
+  color: black;
+  font-size: 20px;
+  margin-left: 30px;
+}
+.dateone{
+  margin-top: 40px;
+  margin-left: -60px;
+  font-size: 20px;
+  color: black;
+}
+.timone{
+  margin-top: -10px;
+  margin-left: -60px;
+  font-size: 20px;
+  color: black;
+}
+.dateon{
+  margin-top: 40px;
+  margin-left: -20px;
+  font-size: 20px;
+  color: black;
+}
+.timon{
+  margin-top: -10px;
+  margin-left: -20px;
+  font-size: 20px;
+  color: black;
+}
+.umain{
+  color: rgb(56, 55, 55);
+    font-size: 55px;
+    text-align: center;
+    margin-top: 90px;
+    font-weight: bold;
+}
+.omg{
+  height: 90px;
+  width: 90px;
+  margin-left: 700px;
+  margin-top: -40px;
+}
+.omgone{
+  font-size: 20px;
+  margin-left: 800px;
+  margin-top: -60px;
+  font-weight: bold;
+}
+.uone{
+  display: flex;
+  height: 300px;
+  width: 500px;
+  margin-top: 40px;
+}
+.uutwo{
+  position: relative;
+  display: inline-block;
+  
+}
+.utwo{
+  height: 300px;
+  width: 250px;
+  transition: transform 0.3s ease;
+}
+.over{
+  background-color: #f7c12c;
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.hover-text{
+  color: black;
+  font-weight: bold;
+  font-size: 25px;
+ }
+.uutwo:hover .over{
+  opacity: 1;
+}
+.ufour{
+  height: 300px;
+  width: 260px;
+}
+.uthree{
+   height: 300px;
+  width: 250px;
+}
+.ufive
+{ height: 300px;
+  width: 260px;}
+
+.usix{
+     height: 300px;
+  width: 250px;
+  }
+  .usev{
+     height: 300px;
+  width: 273px;
+  }
+  
